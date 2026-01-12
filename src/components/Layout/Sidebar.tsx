@@ -11,6 +11,7 @@ const sidebarItems = [
       { name: "대시보드", href: "/dashboard", icon: "📊" },
       { name: "문제 목록", href: "/problems", icon: "📝" },
       { name: "문제 추가", href: "/problems/new", icon: "➕" },
+      { name: "개념 학습", href: "/learn", icon: "📚" },
     ],
   },
   {

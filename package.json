@@ -22,6 +22,7 @@
     "cheerio": "^1.0.0",
     "clsx": "^2.1.0",
     "next": "16.1.1",
+    "prism-react-renderer": "^2.4.1",
     "react": "19.2.3",
     "react-dom": "19.2.3",
     "tailwind-merge": "^2.6.0",

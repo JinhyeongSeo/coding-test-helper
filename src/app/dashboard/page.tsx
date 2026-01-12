@@ -57,33 +57,41 @@ export default function DashboardPage() {
       {/* 통계 카드 */}
       <div className="grid grid-cols-1 md:grid-cols-4 gap-4">
         <div className="bg-white dark:bg-gray-800 rounded-xl border border-gray-200 dark:border-gray-700 p-5">
-          <div className="text-3xl mb-2">📝</div>
-          <div className="text-2xl font-bold text-gray-900 dark:text-gray-100">
-            {stats?.totalProblems || 0}
+          <div className="flex items-center gap-3 mb-2">
+            <span className="text-3xl leading-none">📝</span>
+            <span className="text-2xl font-bold text-gray-900 dark:text-gray-100">
+              {stats?.totalProblems || 0}
+            </span>
           </div>
           <div className="text-sm text-gray-600 dark:text-gray-400">등록된 문제</div>
         </div>
 
         <div className="bg-white dark:bg-gray-800 rounded-xl border border-gray-200 dark:border-gray-700 p-5">
-          <div className="text-3xl mb-2">🚀</div>
-          <div className="text-2xl font-bold text-gray-900 dark:text-gray-100">
-            {stats?.totalSubmissions || 0}
+          <div className="flex items-center gap-3 mb-2">
+            <span className="text-3xl leading-none">🚀</span>
+            <span className="text-2xl font-bold text-gray-900 dark:text-gray-100">
+              {stats?.totalSubmissions || 0}
+            </span>
           </div>
           <div className="text-sm text-gray-600 dark:text-gray-400">총 제출</div>
         </div>
 
         <div className="bg-white dark:bg-gray-800 rounded-xl border border-gray-200 dark:border-gray-700 p-5">
-          <div className="text-3xl mb-2">✅</div>
-          <div className="text-2xl font-bold text-green-600">
-            {stats?.acceptedCount || 0}
+          <div className="flex items-center gap-3 mb-2">
+            <span className="text-3xl leading-none -ml-2">🏆</span>
+            <span className="text-2xl font-bold text-green-600">
+              {stats?.acceptedCount || 0}
+            </span>
           </div>
           <div className="text-sm text-gray-600 dark:text-gray-400">성공</div>
         </div>
 
         <div className="bg-white dark:bg-gray-800 rounded-xl border border-gray-200 dark:border-gray-700 p-5">
-          <div className="text-3xl mb-2">📊</div>
-          <div className="text-2xl font-bold text-blue-600">
-            {acceptRate}%
+          <div className="flex items-center gap-3 mb-2">
+            <span className="text-3xl leading-none">📊</span>
+            <span className="text-2xl font-bold text-blue-600">
+              {acceptRate}%
+            </span>
           </div>
           <div className="text-sm text-gray-600 dark:text-gray-400">정답률</div>
         </div>
