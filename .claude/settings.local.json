@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir:*)",
+      "Bash(npx create-next-app:*)",
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --use-npm --yes)",
+      "Bash(npm install:*)",
+      "Bash(npx prisma:*)",
+      "Bash(npm run build:*)",
+      "Bash(curl:*)",
+      "Bash(npm run dev:*)",
+      "Bash(cat:*)",
+      "Bash(node scripts/add-solution.js:*)",
+      "Bash(git init:*)",
+      "Bash(git remote add:*)",
+      "Bash(git add:*)",
+      "Bash(git commit -m \"$\\(cat <<''EOF''\nInitial commit: 코딩 테스트 도우미 애플리케이션\n\n주요 기능:\n- 백준/프로그래머스 문제 스크래핑\n- Monaco Editor 기반 코드 편집\n- Piston API를 통한 코드 실행 및 채점\n- 오답 노트 및 약점 분석\n- 4단계 힌트 시스템\n- Claude Code 스킬 연동 해설 생성\n\n기술 스택: Next.js 14, TypeScript, Prisma, SQLite, Tailwind CSS\n\n🤖 Generated with [Claude Code]\\(https://claude.com/claude-code\\)\n\nCo-Authored-By: Claude Opus 4.5 <noreply@anthropic.com>\nEOF\n\\)\")"
+    ]
+  }
+}
